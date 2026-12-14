@@ -18,7 +18,7 @@ redirect_from:
     <h1 class="home-name">Shuhua Wu <span class="chinese-name">巫舒华</span></h1>
 
     <p class="home-subtitle">
-      Ph.D. Student in Management Information Systems<br>
+      Ph.D. Candidate in Management Information Systems<br>
       Fox School of Business, Temple University
     </p>
 
