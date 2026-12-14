@@ -9,8 +9,12 @@ redirect_from:
 
 <div class="home-hero">
 
-  <div class="home-hero-photo" style="flex: 0 0 240px; width: 240px; max-width: 100%;">
-  <img src="/w/images/photo1.png" alt="Shuhua Wu" style="width: 100%; height: auto;">
+  <div class="home-hero-photo">
+  <img src="/w/images/photo1.png" alt="Shuhua Wu"
+       style="width: 280px;
+              height: 230px;
+              object-fit: cover;
+              object-position: center top;">
 </div>
 
   <div class="home-hero-text">
